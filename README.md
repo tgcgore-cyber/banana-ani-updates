@@ -1,9 +1,9 @@
-# Banana Ani — Atualizações
+# Atualizações do Banana Ani
 
-Repositório público de atualizações do **Banana Ani** (GitHub Releases + GitHub Pages).
+Repositório público de distribuição das atualizações do Banana Ani.
 
-- Página de atualizações: https://tgcgore-cyber.github.io/banana-ani-updates/
-- Manifesto: https://tgcgore-cyber.github.io/banana-ani-updates/latest.json
-- Código-fonte: https://github.com/tgcgore-cyber/banana-ani
+- **Manifesto público (GitHub Pages):** https://tgcgore-cyber.github.io/banana-ani-updates/latest.json
+- **Página de status:** https://tgcgore-cyber.github.io/banana-ani-updates/
+- **Instaladores:** [GitHub Releases](https://github.com/tgcgore-cyber/banana-ani-updates/releases)
 
-Os arquivos `latest.json` e `index.html` desta branch são gerados automaticamente por `server/publish-github.mjs`; não edite à mão. O instalador fica no GitHub Releases e ainda não é assinado digitalmente (inscrição no SignPath Foundation em preparação).
+Os arquivos `latest.json` e `index.html` desta branch são gerados automaticamente por `server/publish-github.mjs`; não edite à mão. O instalador fica no GitHub Releases (o git/GitHub Pages tem limite de 100 MiB por arquivo). Enquanto a assinatura de código via SignPath Foundation não for aprovada, o instalador não é assinado e o Windows SmartScreen pode avisar na primeira execução; confira sempre o SHA-256 publicado em `latest.json`.
