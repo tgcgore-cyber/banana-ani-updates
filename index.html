@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banana Ani 1.4.5 — Atualizações</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0c0d0f; color: #f2f3f5; font: 15px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .2px; font-size: 20px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: #ffd43b; box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.16); }
+  h1 { font-size: 30px; line-height: 1.2; margin: 22px 0 6px; letter-spacing: -0.5px; }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  p { margin: 0 0 10px; color: #c9ccd2; }
+  .sub { color: #9a9fa8; margin-bottom: 26px; }
+  .card { background: #141518; border: 1px solid #24272d; border-radius: 10px; padding: 20px; margin: 16px 0; }
+  .btn { display: inline-block; background: #f5c518; color: #171204; text-decoration: none; font-weight: 600; padding: 11px 18px; border-radius: 7px; margin: 4px 0 8px; }
+  .btn:hover { background: #ffd43b; }
+  .meta { display: grid; grid-template-columns: 120px 1fr; gap: 6px 14px; margin: 14px 0 0; }
+  .meta dt { color: #8a8f98; }
+  .meta dd { margin: 0; word-break: break-all; }
+  code { font: 13px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; color: #f2f3f5; }
+  a { color: #ffd43b; }
+  footer { margin-top: 28px; color: #8a8f98; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="dot"></span> Banana Ani</div>
+  <h1>Atualizações do Banana Ani</h1>
+  <p class="sub">Animes e mangás no PC. Versão mais recente publicada: <strong>1.4.5</strong>.</p>
+
+  <section class="card">
+    <h2>Baixar o instalador</h2>
+    <a class="btn" href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.4.5/BananaAni-Setup-1.4.5.exe">Baixar BananaAni-Setup-1.4.5.exe</a>
+    <dl class="meta">
+      <dt>Versão</dt><dd>1.4.5</dd>
+      <dt>Tamanho</dt><dd>109742185 bytes (104,7 MB)</dd>
+      <dt>SHA-256</dt><dd><code>bee3b0c8b1357bd25147ec98fe1da890543394a8ea80e21ed76924b908b53379</code></dd>
+      <dt>Publicado em</dt><dd>2026-12-26 01:30:22 UTC</dd>
+      <dt>Release</dt><dd><a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/tag/v1.4.5">v1.4.5</a></dd>
+      <dt>Manifesto</dt><dd><a href="https://tgcgore-cyber.github.io/banana-ani-updates/latest.json">latest.json</a></dd>
+    </dl>
+  </section>
+
+  <section class="card"><h2>Novidades da versão 1.4.5</h2><p>Banana Ani 1.4.5 — primeiro lançamento público do rebrand do TomaPC 1.3.0.</p><p>• Novo nome, ícone (banana com selo de play) e tema escuro com acento amarelo banana #ffd43b; executável BananaAni.exe, instalador BananaAni-Setup-1.4.5.exe e dados em %APPDATA%\Banana Ani.</p><p>• Identificadores próprios: AppId com.bananaani.pc, banco banana-ani.db, ponte window.bananaAni, protocolo banana-media, marcador bananaani-install.json e bridge de atualizações.</p><p>• Migração do TomaPC 1.3.0: feche o app antigo, copie tomato.db para banana-ani.db, session.json, Local Storage e Preferences para %APPDATA%\Banana Ani e limpe ou troque o servidor de atualizações antigo. O acento tomato vira banana e backups/chaves legadas são aceitos.</p><p>• Catálogo de animes e mangás do Tomato Animes, player MP4/HLS, leitor integrado, histórico, favoritos, backup JSON, QA visual e atualizações via GitHub Pages/Releases.</p><p>• Instalador ainda sem assinatura digital (inscrição no SignPath Foundation em preparação). O Windows SmartScreen pode avisar; confira o SHA-256 publicado antes de executar.</p></section>
+
+  <section class="card">
+    <h2>Como o Banana Ani se atualiza</h2>
+    <p>O aplicativo instalado consulta o manifesto <code>latest.json</code> por HTTPS, baixa o instalador desta página, confere tamanho e SHA-256, instala em silêncio e reabre na versão nova. Seus dados locais são preservados.</p>
+    <p>Para conferir o arquivo baixado no Windows:</p>
+    <p><code>Get-FileHash .\BananaAni-Setup-1.4.5.exe -Algorithm SHA256</code></p>
+    <p><strong>Aviso de assinatura:</strong> o instalador ainda não é assinado digitalmente; a assinatura gratuita via SignPath Foundation está pendente de aprovação. O Windows SmartScreen pode exibir um aviso na primeira execução. Confira o SHA-256 exibido acima antes de executar.</p>
+  </section>
+
+  <footer>Repositório de atualizações: <a href="https://github.com/tgcgore-cyber/banana-ani-updates">github.com/tgcgore-cyber/banana-ani-updates</a></footer>
+</main>
+</body>
+</html>
