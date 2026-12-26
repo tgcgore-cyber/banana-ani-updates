@@ -1,0 +1,8 @@
+{
+  "version": "1.4.5",
+  "url": "https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.4.5/BananaAni-Setup-1.4.5.exe",
+  "sha256": "bee3b0c8b1357bd25147ec98fe1da890543394a8ea80e21ed76924b908b53379",
+  "size": 109742185,
+  "notes": "Banana Ani 1.4.5 — primeiro lançamento público do rebrand do TomaPC 1.3.0.\n\n• Novo nome, ícone (banana com selo de play) e tema escuro com acento amarelo banana #ffd43b; executável BananaAni.exe, instalador BananaAni-Setup-1.4.5.exe e dados em %APPDATA%\\Banana Ani.\n• Identificadores próprios: AppId com.bananaani.pc, banco banana-ani.db, ponte window.bananaAni, protocolo banana-media, marcador bananaani-install.json e bridge de atualizações.\n• Migração do TomaPC 1.3.0: feche o app antigo, copie tomato.db para banana-ani.db, session.json, Local Storage e Preferences para %APPDATA%\\Banana Ani e limpe ou troque o servidor de atualizações antigo. O acento tomato vira banana e backups/chaves legadas são aceitos.\n• Catálogo de animes e mangás do Tomato Animes, player MP4/HLS, leitor integrado, histórico, favoritos, backup JSON, QA visual e atualizações via GitHub Pages/Releases.\n• Instalador ainda sem assinatura digital (inscrição no SignPath Foundation em preparação). O Windows SmartScreen pode avisar; confira o SHA-256 publicado antes de executar.",
+  "publishedAt": "2026-12-26T01:30:22.382Z"
+}
