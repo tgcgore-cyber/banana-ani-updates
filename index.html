@@ -14,6 +14,8 @@
   h1 { font-size: 30px; line-height: 1.2; margin: 22px 0 6px; letter-spacing: -0.5px; }
   h2 { font-size: 16px; margin: 0 0 10px; }
   p { margin: 0 0 10px; color: #c9ccd2; }
+  ol { margin: 0 0 10px 20px; color: #c9ccd2; }
+  li { margin-bottom: 4px; }
   .sub { color: #9a9fa8; margin-bottom: 26px; }
   .card { background: #141518; border: 1px solid #24272d; border-radius: 10px; padding: 20px; margin: 16px 0; }
   .btn { display: inline-block; background: #f5c518; color: #171204; text-decoration: none; font-weight: 600; padding: 11px 18px; border-radius: 7px; margin: 4px 0 8px; }
@@ -39,6 +41,7 @@
       <dt>Versão</dt><dd>1.4.5</dd>
       <dt>Tamanho</dt><dd>109742185 bytes (104,7 MB)</dd>
       <dt>SHA-256</dt><dd><code>bee3b0c8b1357bd25147ec98fe1da890543394a8ea80e21ed76924b908b53379</code></dd>
+      <dt>Checksums</dt><dd><a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.4.5/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
       <dt>Publicado em</dt><dd>2026-12-26 01:30:22 UTC</dd>
       <dt>Release</dt><dd><a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/tag/v1.4.5">v1.4.5</a></dd>
       <dt>Manifesto</dt><dd><a href="https://tgcgore-cyber.github.io/banana-ani-updates/latest.json">latest.json</a></dd>
@@ -48,11 +51,22 @@
   <section class="card"><h2>Novidades da versão 1.4.5</h2><p>Banana Ani 1.4.5 — primeiro lançamento público do rebrand do TomaPC 1.3.0.</p><p>• Novo nome, ícone (banana com selo de play) e tema escuro com acento amarelo banana #ffd43b; executável BananaAni.exe, instalador BananaAni-Setup-1.4.5.exe e dados em %APPDATA%\Banana Ani.</p><p>• Identificadores próprios: AppId com.bananaani.pc, banco banana-ani.db, ponte window.bananaAni, protocolo banana-media, marcador bananaani-install.json e bridge de atualizações.</p><p>• Migração do TomaPC 1.3.0: feche o app antigo, copie tomato.db para banana-ani.db, session.json, Local Storage e Preferences para %APPDATA%\Banana Ani e limpe ou troque o servidor de atualizações antigo. O acento tomato vira banana e backups/chaves legadas são aceitos.</p><p>• Catálogo de animes e mangás do Tomato Animes, player MP4/HLS, leitor integrado, histórico, favoritos, backup JSON, QA visual e atualizações via GitHub Pages/Releases.</p><p>• Instalador ainda sem assinatura digital (candidatura à SignPath Foundation não aprovada; o projeto segue sem certificado de assinatura). O Windows SmartScreen pode avisar; confira o SHA-256 publicado antes de executar.</p></section>
 
   <section class="card">
+    <h2>O Windows avisou que o app não é reconhecido?</h2>
+    <p>O instalador 1.4.5 <strong>não tem assinatura digital (Authenticode)</strong>: a candidatura do Banana Ani à SignPath Foundation foi analisada e não aprovada, e o projeto não tem certificado de assinatura de código. Por isso o Windows SmartScreen pode exibir “O Windows protegeu o computador” na primeira execução; o aviso não significa que o arquivo está infectado.</p>
+    <p><strong>Antes de executar, confira o SHA-256.</strong> No Windows, abra o PowerShell na pasta do arquivo baixado e rode:</p>
+    <p><code>Get-FileHash .\BananaAni-Setup-1.4.5.exe -Algorithm SHA256</code></p>
+    <p>O resultado deve ser exatamente <code>bee3b0c8b1357bd25147ec98fe1da890543394a8ea80e21ed76924b908b53379</code>. O mesmo hash está no arquivo <a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.4.5/SHA256SUMS.txt">SHA256SUMS.txt</a> publicado na release.</p>
+    <p>Se o hash coincidir e você quiser instalar:</p>
+    <ol>
+      <li>No aviso do SmartScreen, clique em <strong>Mais informações</strong>.</li>
+      <li>Confira o nome do arquivo e clique em <strong>Executar assim mesmo</strong>.</li>
+    </ol>
+    <p>O código-fonte é público em <a href="https://github.com/tgcgore-cyber/banana-ani">github.com/tgcgore-cyber/banana-ani</a> e o build é feito pelo GitHub Actions. Se o hash não coincidir ou você não quiser instalar um aplicativo sem assinatura, não execute o arquivo. Se uma assinatura for obtida no futuro, o status será atualizado nesta página.</p>
+  </section>
+
+  <section class="card">
     <h2>Como o Banana Ani se atualiza</h2>
     <p>O aplicativo instalado consulta o manifesto <code>latest.json</code> por HTTPS, baixa o instalador desta página, confere tamanho e SHA-256, instala em silêncio e reabre na versão nova. Seus dados locais são preservados.</p>
-    <p>Para conferir o arquivo baixado no Windows:</p>
-    <p><code>Get-FileHash .\BananaAni-Setup-1.4.5.exe -Algorithm SHA256</code></p>
-    <p><strong>Assinatura de código:</strong> o instalador 1.4.5 desta página <strong>não é assinado digitalmente</strong>. A candidatura do Banana Ani à SignPath Foundation foi analisada e não aprovada; o projeto não tem certificado de assinatura de código. O Windows SmartScreen pode exibir um aviso na primeira execução — confira o SHA-256 exibido acima antes de executar. Se uma assinatura for obtida no futuro, o status será atualizado nesta página.</p>
   </section>
 
   <footer>Repositório de atualizações: <a href="https://github.com/tgcgore-cyber/banana-ani-updates">github.com/tgcgore-cyber/banana-ani-updates</a></footer>
