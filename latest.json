@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.2/BananaAni-Setup-1.5.2.exe",
-  "sha256": "a21190684bb916ceb675be5c68fc6bd77b0997130c99ae3571a4ff393cf0ac78",
-  "size": 109773782,
-  "notes": "Banana Ani 1.5.2 — correção do carregamento de episódios e do player.\n\n• Episódios agora usam o endpoint v3 oficial do Tomato Animes (GET /v3/seasons/:id/episodes?order=&limit=25&offset=), com paginação por offset/has_more — o mesmo contrato do aplicativo Android.\n• Player usa o endpoint v3 oficial de streaming (GET /v3/episodes/:id/stream), mantendo qualidades (480p/720p/1080p), próximo/anterior e retomada.\n• Sessões v3 não caem mais no erro \"Sua sessão expirou ou não foi autenticada\" ao abrir um anime; a renovação por /v3/auth/refresh continua ativa e erros reais de sessão seguem sendo exibidos.\n• Sessões antigas salvas por 1.4.x/1.5.0 (só token) continuam válidas via /tokenlogin/ e usam os endpoints legados como compatibilidade quando a API v3 recusa o token antigo.\n• Nenhuma alteração nas demais funções; o timer de sono continua fora do escopo.\n• Instalador sem assinatura Authenticode: confira o SHA-256 publicado antes de executar.",
-  "publishedAt": "2026-12-28T14:54:11.761Z"
+  "version": "1.5.3",
+  "url": "https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.3/BananaAni-Setup-1.5.3.exe",
+  "sha256": "be187466c615ecd20e1074fbb1fc98304844ae83b39d9f6491824a9af76ac92c",
+  "size": 109818505,
+  "notes": "Banana Ani 1.5.3 — correção da lista de capítulos de mangás e do ícone na barra de tarefas.\n\n• Capítulos de mangás agora usam o endpoint v3 oficial do Tomato Animes (GET /v3/mangas/{id}/chapters?order=&limit=100&offset=), com paginação por offset/has_more e complemento em ordem decrescente até o limite de offset 1000 — o mesmo contrato do aplicativo Android.\n• Sessões antigas (só token) continuam usando o endpoint legado como compatibilidade quando a API v3 recusa o token; sessões v3 nunca caem no legado e exibem mensagens claras para 401/403/404.\n• Ícone da barra de tarefas corrigido no pacote: novo AppUserModelID com.bananaani.pc.app, atalhos do Menu Iniciar/Área de Trabalho com AppUserModelID e resources/icon.ico incluído no pacote. Se um botão antigo estiver fixado na barra de tarefas, desfixe e fixe novamente.\n• Nenhuma alteração nas demais funções; o timer de sono continua fora do escopo.\n• Instalador sem assinatura Authenticode: confira o SHA-256 publicado antes de executar.",
+  "publishedAt": "2026-12-28T21:56:18.423Z"
 }
