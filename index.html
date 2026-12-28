@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Banana Ani 1.5.1 — Atualizações</title>
+<title>Banana Ani 1.5.2 — Atualizações</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -32,30 +32,30 @@
 <main>
   <div class="brand"><span class="dot"></span> Banana Ani</div>
   <h1>Atualizações do Banana Ani</h1>
-  <p class="sub">Animes e mangás no PC. Versão mais recente publicada: <strong>1.5.1</strong>.</p>
+  <p class="sub">Animes e mangás no PC. Versão mais recente publicada: <strong>1.5.2</strong>.</p>
 
   <section class="card">
     <h2>Baixar o instalador</h2>
-    <a class="btn" href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.1/BananaAni-Setup-1.5.1.exe">Baixar BananaAni-Setup-1.5.1.exe</a>
+    <a class="btn" href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.2/BananaAni-Setup-1.5.2.exe">Baixar BananaAni-Setup-1.5.2.exe</a>
     <dl class="meta">
-      <dt>Versão</dt><dd>1.5.1</dd>
-      <dt>Tamanho</dt><dd>109773915 bytes (104,7 MB)</dd>
-      <dt>SHA-256</dt><dd><code>892f51aa075d89e40d70c3e1a1047b3ab78d870fc4401a143b4c7ae09fe21afd</code></dd>
-      <dt>Checksums</dt><dd><a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.1/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
-      <dt>Publicado em</dt><dd>2026-12-28 14:14:45 UTC</dd>
-      <dt>Release</dt><dd><a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/tag/v1.5.1">v1.5.1</a></dd>
+      <dt>Versão</dt><dd>1.5.2</dd>
+      <dt>Tamanho</dt><dd>109773782 bytes (104,7 MB)</dd>
+      <dt>SHA-256</dt><dd><code>a21190684bb916ceb675be5c68fc6bd77b0997130c99ae3571a4ff393cf0ac78</code></dd>
+      <dt>Checksums</dt><dd><a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.2/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+      <dt>Publicado em</dt><dd>2026-12-28 14:54:11 UTC</dd>
+      <dt>Release</dt><dd><a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/tag/v1.5.2">v1.5.2</a></dd>
       <dt>Manifesto</dt><dd><a href="https://tgcgore-cyber.github.io/banana-ani-updates/latest.json">latest.json</a></dd>
     </dl>
   </section>
 
-  <section class="card"><h2>Novidades da versão 1.5.1</h2><p>Banana Ani 1.5.1 — correção de login e cadastro.</p><p>• Login e cadastro agora seguem o contrato v3 oficial do Tomato Animes (/v3/auth/login e /v3/auth/register), com hCaptcha oficial, fingerprint e refresh token no formato do app oficial.</p><p>• Sessão v3: validação por /v3/auth/session, renovação automática por /v3/auth/refresh (proativa e após 401) e logout em /v3/auth/logout; access token e refresh token ficam criptografados (safeStorage/DPAPI).</p><p>• Sessões antigas salvas por 1.4.x/1.5.0 continuam válidas via /tokenlogin/; falhas de rede/servidor ou 403 genérico no refresh não deslogam.</p><p>• Cadastro valida nome de usuário (3–24 caracteres, letras/números/espaços) e senha (6–127 caracteres); os erros do servidor são traduzidos para pt-BR.</p><p>• Nenhuma alteração nas demais funções; o timer de sono continua fora do escopo.</p><p>• Instalador sem assinatura Authenticode: confira o SHA-256 publicado antes de executar.</p></section>
+  <section class="card"><h2>Novidades da versão 1.5.2</h2><p>Banana Ani 1.5.2 — correção do carregamento de episódios e do player.</p><p>• Episódios agora usam o endpoint v3 oficial do Tomato Animes (GET /v3/seasons/:id/episodes?order=&amp;limit=25&amp;offset=), com paginação por offset/has_more — o mesmo contrato do aplicativo Android.</p><p>• Player usa o endpoint v3 oficial de streaming (GET /v3/episodes/:id/stream), mantendo qualidades (480p/720p/1080p), próximo/anterior e retomada.</p><p>• Sessões v3 não caem mais no erro &quot;Sua sessão expirou ou não foi autenticada&quot; ao abrir um anime; a renovação por /v3/auth/refresh continua ativa e erros reais de sessão seguem sendo exibidos.</p><p>• Sessões antigas salvas por 1.4.x/1.5.0 (só token) continuam válidas via /tokenlogin/ e usam os endpoints legados como compatibilidade quando a API v3 recusa o token antigo.</p><p>• Nenhuma alteração nas demais funções; o timer de sono continua fora do escopo.</p><p>• Instalador sem assinatura Authenticode: confira o SHA-256 publicado antes de executar.</p></section>
 
   <section class="card">
     <h2>O Windows avisou que o app não é reconhecido?</h2>
-    <p>O instalador 1.5.1 <strong>não tem assinatura digital (Authenticode)</strong>: a candidatura do Banana Ani à SignPath Foundation foi analisada e não aprovada, e o projeto não tem certificado de assinatura de código. Por isso o Windows SmartScreen pode exibir “O Windows protegeu o computador” na primeira execução; o aviso não significa que o arquivo está infectado.</p>
+    <p>O instalador 1.5.2 <strong>não tem assinatura digital (Authenticode)</strong>: a candidatura do Banana Ani à SignPath Foundation foi analisada e não aprovada, e o projeto não tem certificado de assinatura de código. Por isso o Windows SmartScreen pode exibir “O Windows protegeu o computador” na primeira execução; o aviso não significa que o arquivo está infectado.</p>
     <p><strong>Antes de executar, confira o SHA-256.</strong> No Windows, abra o PowerShell na pasta do arquivo baixado e rode:</p>
-    <p><code>Get-FileHash .\BananaAni-Setup-1.5.1.exe -Algorithm SHA256</code></p>
-    <p>O resultado deve ser exatamente <code>892f51aa075d89e40d70c3e1a1047b3ab78d870fc4401a143b4c7ae09fe21afd</code>. O mesmo hash está no arquivo <a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.1/SHA256SUMS.txt">SHA256SUMS.txt</a> publicado na release.</p>
+    <p><code>Get-FileHash .\BananaAni-Setup-1.5.2.exe -Algorithm SHA256</code></p>
+    <p>O resultado deve ser exatamente <code>a21190684bb916ceb675be5c68fc6bd77b0997130c99ae3571a4ff393cf0ac78</code>. O mesmo hash está no arquivo <a href="https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.2/SHA256SUMS.txt">SHA256SUMS.txt</a> publicado na release.</p>
     <p>Se o hash coincidir e você quiser instalar:</p>
     <ol>
       <li>No aviso do SmartScreen, clique em <strong>Mais informações</strong>.</li>
