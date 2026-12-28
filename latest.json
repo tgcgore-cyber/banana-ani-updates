@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.1/BananaAni-Setup-1.5.1.exe",
-  "sha256": "892f51aa075d89e40d70c3e1a1047b3ab78d870fc4401a143b4c7ae09fe21afd",
-  "size": 109773915,
-  "notes": "Banana Ani 1.5.1 — correção de login e cadastro.\n\n• Login e cadastro agora seguem o contrato v3 oficial do Tomato Animes (/v3/auth/login e /v3/auth/register), com hCaptcha oficial, fingerprint e refresh token no formato do app oficial.\n• Sessão v3: validação por /v3/auth/session, renovação automática por /v3/auth/refresh (proativa e após 401) e logout em /v3/auth/logout; access token e refresh token ficam criptografados (safeStorage/DPAPI).\n• Sessões antigas salvas por 1.4.x/1.5.0 continuam válidas via /tokenlogin/; falhas de rede/servidor ou 403 genérico no refresh não deslogam.\n• Cadastro valida nome de usuário (3–24 caracteres, letras/números/espaços) e senha (6–127 caracteres); os erros do servidor são traduzidos para pt-BR.\n• Nenhuma alteração nas demais funções; o timer de sono continua fora do escopo.\n• Instalador sem assinatura Authenticode: confira o SHA-256 publicado antes de executar.",
-  "publishedAt": "2026-12-28T14:14:45.907Z"
+  "version": "1.5.2",
+  "url": "https://github.com/tgcgore-cyber/banana-ani-updates/releases/download/v1.5.2/BananaAni-Setup-1.5.2.exe",
+  "sha256": "a21190684bb916ceb675be5c68fc6bd77b0997130c99ae3571a4ff393cf0ac78",
+  "size": 109773782,
+  "notes": "Banana Ani 1.5.2 — correção do carregamento de episódios e do player.\n\n• Episódios agora usam o endpoint v3 oficial do Tomato Animes (GET /v3/seasons/:id/episodes?order=&limit=25&offset=), com paginação por offset/has_more — o mesmo contrato do aplicativo Android.\n• Player usa o endpoint v3 oficial de streaming (GET /v3/episodes/:id/stream), mantendo qualidades (480p/720p/1080p), próximo/anterior e retomada.\n• Sessões v3 não caem mais no erro \"Sua sessão expirou ou não foi autenticada\" ao abrir um anime; a renovação por /v3/auth/refresh continua ativa e erros reais de sessão seguem sendo exibidos.\n• Sessões antigas salvas por 1.4.x/1.5.0 (só token) continuam válidas via /tokenlogin/ e usam os endpoints legados como compatibilidade quando a API v3 recusa o token antigo.\n• Nenhuma alteração nas demais funções; o timer de sono continua fora do escopo.\n• Instalador sem assinatura Authenticode: confira o SHA-256 publicado antes de executar.",
+  "publishedAt": "2026-12-28T14:54:11.761Z"
 }
